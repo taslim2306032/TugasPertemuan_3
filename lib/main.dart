@@ -178,24 +178,28 @@ class MainPage extends StatelessWidget {
                 childAspectRatio: 0.85,
                 children: [
                   _buildProductCard(
-                    imageUrl: "assets/images/product1.png",
-                    name: "Sepatu",
-                    price: "Rp. 150.000",
+                    imageUrl:
+                        "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+                    name: "Laptop Gaming",
+                    price: "Rp. 6.000.000",
                   ),
                   _buildProductCard(
-                    imageUrl: "assets/images/product2.png",
-                    name: "Tas Ransel",
-                    price: "Rp. 250.000",
+                    imageUrl:
+                        "https://images.unsplash.com/photo-1517036668748-0ca1da334693?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+                    name: "Gelas",
+                    price: "Rp. 26.0000",
                   ),
                   _buildProductCard(
-                    imageUrl: "assets/images/product3.png",
+                    imageUrl:
+                        "https://images.unsplash.com/photo-1596484552834-6a58f850d0d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+                    name: "Anggur",
+                    price: "Rp. 40.000",
+                  ),
+                  _buildProductCard(
+                    imageUrl:
+                        "https://images.unsplash.com/photo-1485965120184-e220f721d03e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
                     name: "Sepeda",
                     price: "Rp. 1.200.000",
-                  ),
-                  _buildProductCard(
-                    imageUrl: "assets/images/product4.png",
-                    name: "Smart Watch",
-                    price: "Rp. 350.000",
                   ),
                 ],
               ),
@@ -241,7 +245,7 @@ class MainPage extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Expanded(
-            child: Image.asset(
+            child: Image.network(
               imageUrl,
               width: double.infinity,
               fit: BoxFit.cover,
